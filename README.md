@@ -1,15 +1,15 @@
-# MiPrimerAPI
+#API
 
 Proyecto hecho en ASP.NET Core Web API, organizado 
 
-## Lo que incluye
+Lo que incluye
 - API propia de productos
 - Conexión a SQL Server LocalDB
 - Estructura simple con Controllers, DTOs, Models, Repositories, Services y Data
 - Consumo de API externa (ReqRes)
 - Swagger para probar los endpoints
 
-## Endpoints principales
+Endpoints principales
 ### Productos
 - GET /api/product
 - GET /api/product/{id}
@@ -17,6 +17,6 @@ Proyecto hecho en ASP.NET Core Web API, organizado
 - PUT /api/product/{id}
 - DELETE /api/product/{id}
 
-### API externa
+API externa
 - GET /api/external/users
 
