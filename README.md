@@ -1,6 +1,6 @@
 # MiPrimerAPI
 
-Proyecto hecho en ASP.NET Core Web API, organizado de forma sencilla para un taller universitario.
+Proyecto hecho en ASP.NET Core Web API, organizado 
 
 ## Lo que incluye
 - API propia de productos
